@@ -46,7 +46,7 @@ Most notably, this application uses:
 Review the libs.versions.toml and app Gradle files for further dependency versions for this project.
 
 ### Installation
-Clone the repository from: 
+Clone the repository from: git@gitlab.com:wgu-gitlab-environment/student-repos/CR-Parsons/d424-software-engineering-capstone.git
 
 ### Usage
 Use your preferred method for running Android applications.
